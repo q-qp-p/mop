@@ -37,7 +37,7 @@ def build(out, nfpm):
                 with path.open('rb') as stream:tar.addfile(info,stream)
         config={'name':'mop','arch':'all','platform':'linux','version':version,'release':'1',
                 'maintainer':'Egbertjing <91329273+Egbertjing@users.noreply.github.com>',
-                'description':'modeio all-in-one process monitor with AI security review',
+                'description':'Linux process monitor with AI security review by ModeIO',
                 'homepage':'https://github.com/mode-io/mop','license':'Proprietary',
                 'section':'utils','priority':'optional','contents':[
                     {'src':str(path),'dst':'/usr/'+str(path.relative_to(stage)),

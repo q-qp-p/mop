@@ -2,13 +2,8 @@ https://github.com/user-attachments/assets/1375e751-ebdf-40ff-bdaa-c1cdbcc4b606
 
 <h1 align="center">MOP — top, for the age of AI agents.</h1>
 
-MOP is modeio's all-in-one product for seeing what AI agents do on a computer.
-It brings the familiarity of **top**, **htop** and **btop** together with AI security
-review: inspect processes, follow their activity, and open the evidence behind a decision.
-
-The film introduces the three terminal views, the guard model slot, and the
-vLLM-Jev engine behind them—with specialized guards for privacy, permissions,
-content and compliance in the product roadmap.
+MOP is a Linux process monitor from ModeIO. Inspect running processes, follow
+what AI agents do, and review the evidence behind security decisions.
 
 <p align="center">
   <a href="#install">Install</a> · <a href="#use-it-like-top">Usage</a> · <a href="#see-it-in-action">Live demos</a> · <a href="#models">Models</a> · <a href="docs/README.md">Docs</a>
@@ -95,16 +90,16 @@ processes from the same terminal. [Customize categories and the shared prompt �
 
 ## Models
 
-OpenJev powers the current core slot while we build the MOP model family.
+The current release uses OpenJev for activity review.
 Press **m**, or run `mop models`, to explore the catalog.
 
 | Model | Focus | Status |
 | --- | --- | --- |
-| **jev-core** | General activity review | OpenJev placeholder available; dedicated model coming soon |
-| **guard-privacy** | Personal data and secret exposure | Coming soon |
-| **guard-permission** | Permissions and authorization | Coming soon |
-| **guard-content** | Harmful content and scams | Coming soon |
-| **guard-compliance** | Policy and compliance review | Coming soon |
+| **jev-core** | General activity review | Available with OpenJev |
+| **guard-privacy** | Personal data and secret exposure | Planned |
+| **guard-permission** | Permissions and authorization | Planned |
+| **guard-content** | Harmful content and scams | Planned |
+| **guard-compliance** | Policy and compliance review | Planned |
 
 [Model slots and custom rules →](docs/model-slots.md)
 
@@ -114,5 +109,5 @@ Press **m**, or run `mop models`, to explore the catalog.
 [Capture coverage](docs/network-coverage.md) · [Architecture](docs/architecture.md) ·
 [Performance](docs/latency-optimization.md)
 
-Built by **modeio**. Inspired by [top](https://man7.org/linux/man-pages/man1/top.1.html),
+Built by **ModeIO**. Inspired by [top](https://man7.org/linux/man-pages/man1/top.1.html),
 [htop](https://github.com/htop-dev/htop) and [btop](https://github.com/aristocratos/btop).

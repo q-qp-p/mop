@@ -31,7 +31,7 @@ The setup script installs `/usr/share/keyrings/modeio-mop.gpg` and `/etc/apt/sou
 
 Public key fingerprint: `C94233E80CC367A5C21CDC23737CB9C3307434B1`.
 
-This is modeio's package source, not the distribution's default repository.
+ModeIO maintains this package source separately from your distribution.
 
 ## Fedora / RHEL, Arch, and other Linux systems
 
